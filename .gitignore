@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Archivos temporales del proyecto
+agarradera.html
+test.html
+parse_test.js
+mltest.py
+mltest.js
+ml_seller_test.py
+split.py
+test_fetch.py
+
+# Editor
+.vscode/
+.claude/

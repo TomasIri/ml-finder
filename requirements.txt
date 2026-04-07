@@ -1,0 +1,2 @@
+# ML Finder — solo usa librerías estándar de Python
+# Este archivo le indica a Render que es una app Python

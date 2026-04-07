@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ML Finder – Mejor precio en Mercado Libre Argentina</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<div class="app">
+
+  <header class="hdr">
+    <div class="hdr-logo">
+      <div class="hdr-icon">🛒</div>
+      <h1>ML Finder</h1>
+    </div>
+    <p class="hdr-sub">Encontrá la mejor manera de comprar en Mercado Libre Argentina</p>
+  </header>
+
+  <div class="search-card">
+    <div class="search-row">
+      <div class="field field-main">
+        <span class="field-lbl">¿Qué querés comprar?</span>
+        <input type="text" id="productInput" placeholder="Ej: termo stanley 1L, auriculares samsung..." />
+      </div>
+      <div class="field field-zip">
+        <span class="field-lbl">Código postal (opcional)</span>
+        <input type="text" id="zipInput" placeholder="Ej: 1425, 5000" maxlength="8" />
+      </div>
+      <button class="btn-search" id="searchBtn" onclick="startSearch()">🔍 Analizar</button>
+    </div>
+  </div>
+
+  <div class="prog-card" id="progCard">
+    <div class="steps">
+      <div class="step" id="s1"><div class="step-dot">1</div><span>Buscando en Mercado Libre...</span></div>
+      <div class="step" id="s2"><div class="step-dot">2</div><span>Analizando precios y envíos...</span></div>
+      <div class="step" id="s3"><div class="step-dot">3</div><span>Buscando complementos inteligentes...</span></div>
+      <div class="step" id="s4"><div class="step-dot">4</div><span>Calculando las 3 mejores opciones...</span></div>
+    </div>
+  </div>
+
+  <div class="err-card" id="errCard"></div>
+
+  <div id="resultsSection" style="display:none;">
+    <p class="res-lbl" id="resLbl"></p>
+    <div class="res-grid" id="resGrid"></div>
+    <p class="disclaimer">
+      ⚠️ Precios al momento de la búsqueda. Verificá siempre en Mercado Libre antes de comprar.<br>
+      Para el Combo Inteligente, confirmá con el vendedor si al comprar ambos aplica envío gratis combinado.
+    </p>
+  </div>
+
+</div>
+<script src="app.js"></script>
+
+</body>
+</html>
